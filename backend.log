@@ -1,0 +1,1439 @@
+
+> pacificsuppliers@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (6) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT 1+1 AS result
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `users` (`id` INTEGER NOT NULL auto_increment , `name` VARCHAR(120) NOT NULL, `role` VARCHAR(50) NOT NULL UNIQUE, `email` VARCHAR(160) NOT NULL UNIQUE, `department` VARCHAR(80) NOT NULL, `permissions` JSON NOT NULL, `lastAccess` VARCHAR(30) NOT NULL DEFAULT 'Sin acceso', `passwordHash` VARCHAR(255) NOT NULL, `status` VARCHAR(30) NOT NULL DEFAULT 'Activo', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `clients` (`id` INTEGER NOT NULL auto_increment , `name` VARCHAR(160) NOT NULL, `contact` VARCHAR(120) NOT NULL, `email` VARCHAR(160) NOT NULL UNIQUE, `phone` VARCHAR(30) NOT NULL, `address` VARCHAR(255) NOT NULL, `category` VARCHAR(80) NOT NULL, `status` VARCHAR(30) NOT NULL DEFAULT 'Prospecto', `ordersCount` INTEGER NOT NULL DEFAULT 0, `lastOrderDate` DATE, `totalSales` DECIMAL(12,2) NOT NULL DEFAULT 0, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `products` (`id` INTEGER NOT NULL auto_increment , `sku` VARCHAR(60) NOT NULL UNIQUE, `name` VARCHAR(160) NOT NULL, `category` VARCHAR(80) NOT NULL, `unit` VARCHAR(30) NOT NULL DEFAULT 'kg', `salePrice` DECIMAL(12,2) NOT NULL, `unitCost` DECIMAL(12,2) NOT NULL, `supplier` VARCHAR(120) NOT NULL, `status` VARCHAR(30) NOT NULL DEFAULT 'Activo', `description` TEXT NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `inventory_items` (`id` INTEGER NOT NULL auto_increment , `product` VARCHAR(160) NOT NULL, `category` VARCHAR(80) NOT NULL, `stock` DECIMAL(12,2) NOT NULL, `minStock` DECIMAL(12,2) NOT NULL, `unit` VARCHAR(30) NOT NULL DEFAULT 'kg', `unitCost` DECIMAL(12,2) NOT NULL, `supplier` VARCHAR(120) NOT NULL, `location` VARCHAR(120) NOT NULL, `lot` VARCHAR(80) NOT NULL, `expirationDate` DATE NOT NULL, `status` VARCHAR(30) NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `activities` (`id` INTEGER NOT NULL auto_increment , `title` VARCHAR(180) NOT NULL, `client` VARCHAR(160) NOT NULL, `owner` VARCHAR(80) NOT NULL, `dueDate` DATE NOT NULL, `dueTime` VARCHAR(10) NOT NULL, `channel` VARCHAR(50) NOT NULL, `priority` VARCHAR(30) NOT NULL, `status` VARCHAR(30) NOT NULL, `nextStep` TEXT NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `orders` (`id` INTEGER NOT NULL auto_increment , `folio` VARCHAR(50) NOT NULL UNIQUE, `client` VARCHAR(160) NOT NULL, `contact` VARCHAR(120) NOT NULL, `createdAtDate` DATE NOT NULL, `deliveryDate` DATE NOT NULL, `deliveryWindow` VARCHAR(60) NOT NULL, `total` DECIMAL(12,2) NOT NULL DEFAULT 0, `paymentStatus` VARCHAR(40) NOT NULL, `status` VARCHAR(40) NOT NULL, `priority` VARCHAR(30) NOT NULL, `owner` VARCHAR(80) NOT NULL, `items` JSON NOT NULL, `notes` TEXT NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `deleted_products` (`id` INTEGER NOT NULL auto_increment , `sku` VARCHAR(60) NOT NULL, `name` VARCHAR(160) NOT NULL, `deletionReason` TEXT NOT NULL, `deletedAtDate` DATE NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'compras';
+Executing (default): INSERT INTO `users` (`id`,`name`,`role`,`email`,`department`,`permissions`,`lastAccess`,`passwordHash`,`status`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?);
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`id` = '1';
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin' AND `User`.`id` != 1;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`email` = 'admin@pacificsuppliers.mx' AND `User`.`id` != 1;
+Executing (default): UPDATE `users` SET `permissions`=?,`updatedAt`=? WHERE `id` = ?
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`id` = '2';
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'compras' AND `User`.`id` != 2;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`email` = 'maria@pacificsupplier.mx' AND `User`.`id` != 2;
+Executing (default): UPDATE `users` SET `name`=?,`updatedAt`=? WHERE `id` = ?
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'compras';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'logistica';
+Executing (default): INSERT INTO `users` (`id`,`name`,`role`,`email`,`department`,`permissions`,`lastAccess`,`passwordHash`,`contrasena`,`status`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?,?);
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'logistica';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'logistica';
+Executing (default): UPDATE `users` SET `lastAccess`=?,`updatedAt`=? WHERE `id` = ?
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'compras';
+Executing (default): UPDATE `users` SET `lastAccess`=?,`updatedAt`=? WHERE `id` = ?
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): INSERT INTO `clients` (`id`,`name`,`contact`,`email`,`phone`,`address`,`category`,`status`,`ordersCount`,`totalSales`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?,?);
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): CREATE TABLE IF NOT EXISTS `sales` (`id` INTEGER NOT NULL auto_increment , `folio` VARCHAR(60) NOT NULL UNIQUE, `generatedOrderId` VARCHAR(60) NOT NULL, `clientId` INTEGER NOT NULL, `client` VARCHAR(160) NOT NULL, `productId` INTEGER NOT NULL, `product` VARCHAR(160) NOT NULL, `quantity` DECIMAL(12,2) NOT NULL, `unit` VARCHAR(30) NOT NULL, `unitPrice` DECIMAL(12,2) NOT NULL, `total` DECIMAL(12,2) NOT NULL, `grossProfit` DECIMAL(12,2) NOT NULL, `paymentStatus` VARCHAR(40) NOT NULL, `paymentMethod` VARCHAR(60) NOT NULL, `saleDate` DATE NOT NULL, `deliveryDate` DATE NOT NULL, `deliveryWindow` VARCHAR(60) NOT NULL, `notes` TEXT NOT NULL, `seller` VARCHAR(120) NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, PRIMARY KEY (`id`)) ENGINE=InnoDB;
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): START TRANSACTION;
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` WHERE `Client`.`id` = 1;
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` WHERE `Product`.`id` = 1;
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` WHERE `InventoryItem`.`product` = 'Camaron pacotilla' LIMIT 1 FOR UPDATE;
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): INSERT INTO `sales` (`id`,`folio`,`generatedOrderId`,`clientId`,`client`,`productId`,`product`,`quantity`,`unit`,`unitPrice`,`total`,`grossProfit`,`paymentStatus`,`paymentMethod`,`saleDate`,`deliveryDate`,`deliveryWindow`,`notes`,`seller`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): INSERT INTO `orders` (`id`,`folio`,`client`,`contact`,`createdAtDate`,`deliveryDate`,`deliveryWindow`,`total`,`paymentStatus`,`status`,`priority`,`owner`,`items`,`notes`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?);
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): INSERT INTO `activities` (`id`,`title`,`client`,`owner`,`dueDate`,`dueTime`,`channel`,`priority`,`status`,`nextStep`,`createdAt`,`updatedAt`) VALUES (DEFAULT,?,?,?,?,?,?,?,?,?,?,?);
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): UPDATE `inventory_items` SET `stock`=?,`updatedAt`=? WHERE `id` = ?
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): UPDATE `clients` SET `totalSales`=?,`ordersCount`=?,`lastOrderDate`=?,`updatedAt`=? WHERE `id` = ?
+Executing (f3c9c828-ff5b-4a0f-949e-9ed7b6aed9ce): COMMIT;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` WHERE `User`.`role` = 'admin';
+Executing (default): UPDATE `users` SET `lastAccess`=?,`updatedAt`=? WHERE `id` = ?
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client` ORDER BY `Client`.`id` ASC;
+Executing (default): SELECT `id`, `title`, `client`, `owner`, `dueDate`, `dueTime`, `channel`, `priority`, `status`, `nextStep`, `createdAt`, `updatedAt` FROM `activities` AS `Activity` ORDER BY `Activity`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order` ORDER BY `Order`.`id` DESC;
+Executing (default): SELECT `id`, `product`, `category`, `stock`, `minStock`, `unit`, `unitCost`, `supplier`, `location`, `lot`, `expirationDate`, `status`, `createdAt`, `updatedAt` FROM `inventory_items` AS `InventoryItem` ORDER BY `InventoryItem`.`id` ASC;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product` ORDER BY `Product`.`id` ASC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `folio`, `generatedOrderId`, `clientId`, `client`, `productId`, `product`, `quantity`, `unit`, `unitPrice`, `total`, `grossProfit`, `paymentStatus`, `paymentMethod`, `saleDate`, `deliveryDate`, `deliveryWindow`, `notes`, `seller`, `createdAt`, `updatedAt` FROM `sales` AS `Sale` ORDER BY `Sale`.`id` DESC;
+Executing (default): SELECT `id`, `name`, `contact`, `email`, `phone`, `address`, `category`, `status`, `ordersCount`, `lastOrderDate`, `totalSales`, `createdAt`, `updatedAt` FROM `clients` AS `Client`;
+Executing (default): SELECT `id`, `folio`, `client`, `contact`, `createdAtDate`, `deliveryDate`, `deliveryWindow`, `total`, `paymentStatus`, `status`, `priority`, `owner`, `items`, `notes`, `createdAt`, `updatedAt` FROM `orders` AS `Order`;
+Executing (default): SELECT `id`, `sku`, `name`, `category`, `unit`, `salePrice`, `unitCost`, `supplier`, `status`, `description`, `createdAt`, `updatedAt` FROM `products` AS `Product`;
+Executing (default): SELECT `id`, `name`, `role`, `email`, `department`, `permissions`, `lastAccess`, `passwordHash`, `contrasena`, `status`, `createdAt`, `updatedAt` FROM `users` AS `User` ORDER BY `User`.`id` ASC;
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[32m[nodemon] restarting due to changes...[39m
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (7) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (6) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'users' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `users`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'clients' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `clients`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'inventory_items' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `inventory_items`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'activities' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `activities`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'orders' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `orders`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'deleted_products' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `deleted_products`
+Executing (default): SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' AND TABLE_NAME = 'sales' AND TABLE_SCHEMA = 'pacific_suppliers'
+Executing (default): SHOW INDEX FROM `sales`
+Servidor corriendo en puerto 3000
